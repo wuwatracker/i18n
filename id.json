@@ -568,7 +568,7 @@
         "export_profile_description": "Buat salinan profil aktif Anda untuk dibagikan atau dicadangkan",
         "import_pull_history": "Impor Riwayat Permohonan",
         "import_pull_history_description": "Unggah riwayat permohonan Anda melalui format yang didukung",
-        "export_pull_history": "Impor Riwayat Permohonan",
+        "export_pull_history": "Ekspor Riwayat Permohonan",
         "export_pull_history_description": "Buat cadangan lokal riwayat permohonan Anda demi keamanan",
         "pulls_file_import_dialog_title": "Impor Riwayat Permohonan Lokal",
         "pulls_file_import_dialog_description_supported_files": "Fitur ini menerima file JSON <code>wuwatracker-pulls</code> dan <code>wuwatracker-convene-history</code> yang mengikuti format situs web kami.",
