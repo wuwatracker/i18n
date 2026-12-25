@@ -37,6 +37,7 @@
         "Rover-Spectro": "Rover-Spectro",
         "Rover-Aero": "Rover-Aero",
         "Aalto": "Aalto",
+        "Anna": "Anna",
         "Aemeath": "Aemeath",
         "Augusta": "Augusta",
         "Baizhi": "Baizhi",
@@ -63,6 +64,7 @@
         "Jiyan": "Jiyan",
         "Lily": "Lily",
         "Lingyang": "Lingyang",
+        "Lucielle": "Lucielle",
         "Lucilla": "Lucilla",
         "Lucy": "Lucy",
         "Lumi": "Lumi",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "Lux & Umbra",
         "Marcato": "Marcato",
         "Meditations on Mercy": "Meditations on Mercy",
+        "Meow": "Meow",
         "Moongazer's Sigil": "Moongazer's Sigil",
+        "Nightmare's Desire": "Nightmare's Desire",
         "Novaburst": "Novaburst",
         "Ocean's Gift": "Ocean's Gift",
+        "Old Fang": "Old Fang",
         "Originite: Type I": "Originite: Type I",
         "Originite: Type II": "Originite: Type II",
         "Originite: Type III": "Originite: Type III",
@@ -478,7 +483,9 @@
       "disclaimer": "WuWaTracker bağımsız bir fan projesidir, Kuro Games ile hiçbir bağımız yoktur. Tüm oyun dosyaları, içerikleri vb... yasal sahiplerine aittir."
     },
     "achievements": {
-      "no_achievements_found": "başarım bulunamadı"
+      "no_achievements_found": "başarım bulunamadı",
+      "tags": "Etiketler",
+      "no_tags_found": "Etiket bulunamadı"
     },
     "tracker": {
       "banner_summary": "Banner Özeti",
