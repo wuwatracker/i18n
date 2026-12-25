@@ -37,6 +37,7 @@
         "Rover-Spectro": "Nomade-Spectro",
         "Rover-Aero": "Nomade-Aero",
         "Aalto": "Aalto",
+        "Anna": "Anna",
         "Aemeath": "Aemeath",
         "Augusta": "Augusta",
         "Baizhi": "Baizhi",
@@ -63,6 +64,7 @@
         "Jiyan": "Jiyan",
         "Lily": "Lily",
         "Lingyang": "Lingyang",
+        "Lucielle": "Lucielle",
         "Lucilla": "Lucilla",
         "Lucy": "Lucy",
         "Lumi": "Lumi",
@@ -145,7 +147,7 @@
         "Laser Shearer": "Laser Shearer",
         "Legend of Drunken Hero": "Légende du Héros Ivre",
         "Lethean Elegy": "Lethean Elegy",
-        "Lullaby": "Lullaby",
+        "Lullaby": "La Berceuse",
         "Lunar Cutter": "Tailleur lunaire",
         "Lumingloss": "Lumineux",
         "Luminous Hymn": "Hymne Lumineux",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "Lux & Umbra",
         "Marcato": "Marcato",
         "Meditations on Mercy": "Méditations sur la Grâce",
+        "Meow": "Miaou",
         "Moongazer's Sigil": "Moongazer's Sigil",
+        "Nightmare's Desire": "Désir du cauchemar",
         "Novaburst": "Éclat de Nova",
         "Ocean's Gift": "Don de L'Océan",
+        "Old Fang": "Croc ancien",
         "Originite: Type I": "Originite: Type I",
         "Originite: Type II": "Originite: Type II",
         "Originite: Type III": "Originite: Type III",
@@ -478,7 +483,9 @@
       "disclaimer": "Ce site est un projet de fan indépendant, non affilié ou approuvé par Kuro Games. Tous les éléments, contenus et marques du jeu appartiennent à leurs propriétaires respectifs."
     },
     "achievements": {
-      "no_achievements_found": "pas de succès trouvé"
+      "no_achievements_found": "pas de succès trouvé",
+      "tags": "Étiquettes",
+      "no_tags_found": "Aucune étiquette trouvée"
     },
     "tracker": {
       "banner_summary": "Résumé de bannière",
