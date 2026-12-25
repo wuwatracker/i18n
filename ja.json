@@ -37,6 +37,7 @@
         "Rover-Spectro": "漂泊者・回折",
         "Rover-Aero": "漂泊者・気動",
         "Aalto": "アールト",
+        "Anna": "アンナ",
         "Aemeath": "エイメス",
         "Augusta": "オーガスタ",
         "Baizhi": "白芷",
@@ -63,6 +64,7 @@
         "Jiyan": "忌炎",
         "Lily": "リリー",
         "Lingyang": "凌陽",
+        "Lucielle": "ルシェル",
         "Lucilla": "ルシラー",
         "Lucy": "ルーシー",
         "Lumi": "灯灯",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "ルクス＆アンブラ",
         "Marcato": "狂乱マルカート",
         "Meditations on Mercy": "寛恕のタ・エイス・ヘアウトン",
+        "Meow": "ミァウ",
         "Moongazer's Sigil": "万物を書き留める月相",
+        "Nightmare's Desire": "ナイトメア・デザイアー",
         "Novaburst": "疾走の星",
         "Ocean's Gift": "海の恩恵",
+        "Old Fang": "オールド・ファング",
         "Originite: Type I": "本源長刃・試作壱",
         "Originite: Type II": "本源迅刀・試作弐",
         "Originite: Type III": "本源拳銃・試作参",
@@ -478,7 +483,9 @@
       "disclaimer": "これは独立したファンメイドのプロジェクトであり、KURO GAMES と提携または承認されたものではありません。すべてのゲームアセット、コンテンツ、および商標はそれぞれの所有者に帰属します。"
     },
     "achievements": {
-      "no_achievements_found": "アチーブメントが見つかりません"
+      "no_achievements_found": "アチーブメントが見つかりません",
+      "tags": "タグ",
+      "no_tags_found": "タグが見つかりません"
     },
     "tracker": {
       "banner_summary": "集音イベント概要",
