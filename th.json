@@ -37,6 +37,7 @@
         "Rover-Spectro": "Rover-Spectro",
         "Rover-Aero": "Rover-Aero",
         "Aalto": "Aalto",
+        "Anna": "Anna",
         "Aemeath": "Aemeath",
         "Augusta": "Augusta",
         "Baizhi": "ไป๋จื๋อ",
@@ -63,6 +64,7 @@
         "Jiyan": "Jiyan",
         "Lily": "Lily",
         "Lingyang": "หลิงหยาง",
+        "Lucielle": "Lucielle",
         "Lucilla": "Lucilla",
         "Lucy": "Lucy",
         "Lumi": "ลูมิ",
@@ -145,7 +147,7 @@
         "Laser Shearer": "Laser Shearer",
         "Legend of Drunken Hero": "Legend of Drunken Hero",
         "Lethean Elegy": "Lethean Elegy",
-        "Lullaby": "Lullaby",
+        "Lullaby": "ลำนำกล่อมวิญญาณ",
         "Lunar Cutter": "ดาบตัดจันทรา",
         "Lumingloss": "Lumingloss",
         "Luminous Hymn": "Luminous Hymn",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "Lux & Umbra",
         "Marcato": "Marcato",
         "Meditations on Mercy": "Meditations on Mercy",
+        "Meow": "เมี้ยว",
         "Moongazer's Sigil": "Moongazer's Sigil",
+        "Nightmare's Desire": "ตัณหาแห่งฝันร้าย",
         "Novaburst": "Novaburst",
         "Ocean's Gift": "Ocean's Gift",
+        "Old Fang": "เขี้ยวอดีต",
         "Originite: Type I": "Originite: Type I",
         "Originite: Type II": "Originite: Type II",
         "Originite: Type III": "Originite: Type III",
@@ -478,7 +483,9 @@
       "disclaimer": "นี่คือแฟนโปรเจกต์อิสระ ที่ไม่ได้เกี่ยวข้องหรือได้รับการสนับสนุนจากทาง Kuro Games ทรัพย์สินของเกม เนื้อหา และเครื่องหมายการค้าทั้งหมดนั้นเป็นของเจ้าของที่เกี่ยวข้อง"
     },
     "achievements": {
-      "no_achievements_found": "ไม่พบความสำเร็จ"
+      "no_achievements_found": "ไม่พบความสำเร็จ",
+      "tags": "แท็ก",
+      "no_tags_found": "ไม่พบแท็ก"
     },
     "tracker": {
       "banner_summary": "สรุปตู้กาชา",
