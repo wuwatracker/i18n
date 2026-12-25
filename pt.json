@@ -37,6 +37,7 @@
         "Rover-Spectro": "Rover-Fotônico",
         "Rover-Aero": "Rover-Pneumático",
         "Aalto": "Aalto",
+        "Anna": "Anna",
         "Aemeath": "Aemeath",
         "Augusta": "Augusta",
         "Baizhi": "Baizhi",
@@ -63,6 +64,7 @@
         "Jiyan": "Jiyan",
         "Lily": "Lily",
         "Lingyang": "Lingyang",
+        "Lucielle": "Lucielle",
         "Lucilla": "Lucilla",
         "Lucy": "Lucy",
         "Lumi": "Lumi",
@@ -145,7 +147,7 @@
         "Laser Shearer": "Laser Cromático",
         "Legend of Drunken Hero": "Lenda de Heróis Bêbados",
         "Lethean Elegy": "Lamento do Ocaso",
-        "Lullaby": "Lullaby",
+        "Lullaby": "Acalanto",
         "Lunar Cutter": "Oeste Ascendente",
         "Lumingloss": "Lúmengloss",
         "Luminous Hymn": "Hino Luminoso",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "Lux & Umbra",
         "Marcato": "Marcato",
         "Meditations on Mercy": "Meditações sobre a Misericórdia",
+        "Meow": "Miau",
         "Moongazer's Sigil": "Notas do Luar Eterno",
+        "Nightmare's Desire": "Desejo do Pesadelo",
         "Novaburst": "Explonova",
         "Ocean's Gift": "Dádiva do Mar",
+        "Old Fang": "Presa Antiga",
         "Originite: Type I": "Originita: Tipo I",
         "Originite: Type II": "Originita: Tipo II",
         "Originite: Type III": "Originita: Tipo III",
@@ -478,7 +483,9 @@
       "disclaimer": "Este é um projeto de fã independente, não afiliado nem endossado pela Kuro Games. Todos os recursos, conteúdos e marcas registradas do jogo pertencem aos seus respectivos proprietários."
     },
     "achievements": {
-      "no_achievements_found": "nenhuma conquista encontrada"
+      "no_achievements_found": "nenhuma conquista encontrada",
+      "tags": "Tags",
+      "no_tags_found": "Nenhuma tag encontrada"
     },
     "tracker": {
       "banner_summary": "Resumo do Banner",
