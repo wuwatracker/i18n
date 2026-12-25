@@ -37,6 +37,7 @@
         "Rover-Spectro": "방랑자-회절",
         "Rover-Aero": "방랑자-기류",
         "Aalto": "알토",
+        "Anna": "안나",
         "Aemeath": "에이메스",
         "Augusta": "아우구스타",
         "Baizhi": "설지",
@@ -63,6 +64,7 @@
         "Jiyan": "기염",
         "Lily": "릴리",
         "Lingyang": "능양",
+        "Lucielle": "루시엘",
         "Lucilla": "루실라",
         "Lucy": "루시",
         "Lumi": "루미",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "얽혀진 빛과 그림자",
         "Marcato": "바람의 악센트",
         "Meditations on Mercy": "용서의 명상록",
+        "Meow": "미야오",
         "Moongazer's Sigil": "세상 만물의 진리",
+        "Nightmare's Desire": "악몽의 욕망",
         "Novaburst": "천공의 순간",
         "Ocean's Gift": "바다의 선물",
+        "Old Fang": "낡은 송곳니",
         "Originite: Type I": "원능의 대검 · 견습I",
         "Originite: Type II": "원능의 직검 · 견습II",
         "Originite: Type III": "원능의 권총 · 견습III",
@@ -478,7 +483,9 @@
       "disclaimer": "이것은 쿠로 게임즈와 제휴하거나 후원하지 않는 독립 팬 프로젝트입니다. 모든 게임 에셋, 콘텐츠와 소재의 트레이드마크와 저작권은 Kuro Games에 있습니다."
     },
     "achievements": {
-      "no_achievements_found": "업적을 찾을 수 없습니다"
+      "no_achievements_found": "업적을 찾을 수 없습니다",
+      "tags": "태그",
+      "no_tags_found": "태그를 찾을 수 없습니다"
     },
     "tracker": {
       "banner_summary": "배너 개요",
