@@ -37,6 +37,7 @@
         "Rover-Spectro": "Rover-Spectro",
         "Rover-Aero": "Rover-Aero",
         "Aalto": "Aalto",
+        "Anna": "Anna",
         "Aemeath": "Aemeath",
         "Augusta": "Augusta",
         "Baizhi": "Baizhi",
@@ -63,6 +64,7 @@
         "Jiyan": "Jiyan",
         "Lily": "Lily",
         "Lingyang": "Lingyang",
+        "Lucielle": "Lucielle",
         "Lucilla": "Lucilla",
         "Lucy": "Lucy",
         "Lumi": "Lumi",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "Lux & Umbra",
         "Marcato": "Marcato",
         "Meditations on Mercy": "Meditations on Mercy",
+        "Meow": "Meow",
         "Moongazer's Sigil": "Moongazer's Sigil",
+        "Nightmare's Desire": "Nightmare's Desire",
         "Novaburst": "Novaburst",
         "Ocean's Gift": "Ocean's Gift",
+        "Old Fang": "Old Fang",
         "Originite: Type I": "Originite: Type I",
         "Originite: Type II": "Originite: Type II",
         "Originite: Type III": "Originite: Type III",
@@ -478,7 +483,9 @@
       "disclaimer": "Đây là một dự án độc lập do người hâm mộ thực hiện, không liên quan hoặc được xác nhận bởi Kuro Games. Tất cả các tài nguyên, nội dung và thương hiệu game thuộc về chủ sở hữu tương ứng."
     },
     "achievements": {
-      "no_achievements_found": "không phát hiện thành tựu"
+      "no_achievements_found": "không phát hiện thành tựu",
+      "tags": "Thẻ",
+      "no_tags_found": "Không tìm thấy thẻ nào"
     },
     "tracker": {
       "banner_summary": "Tổng kết Banner",
