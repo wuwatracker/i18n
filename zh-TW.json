@@ -37,6 +37,7 @@
         "Rover-Spectro": "漂泊者-衍射",
         "Rover-Aero": "漂泊者-氣動",
         "Aalto": "秋水",
+        "Anna": "安娜",
         "Aemeath": "愛彌斯",
         "Augusta": "奧古斯塔",
         "Baizhi": "白芷",
@@ -61,8 +62,9 @@
         "Jingran": "景燃",
         "Jinhsi": "今汐",
         "Jiyan": "忌炎",
-        "Lily": "Lily",
+        "Lily": "莉莉",
         "Lingyang": "凌陽",
+        "Lucielle": "露希爾",
         "Lucilla": "洛瑟菈",
         "Lucy": "露西",
         "Lumi": "燈燈",
@@ -145,7 +147,7 @@
         "Laser Shearer": "雷射切變",
         "Legend of Drunken Hero": "酩酊的英雄志",
         "Lethean Elegy": "幽冥的忘憂章",
-        "Lullaby": "Lullaby",
+        "Lullaby": "安魂",
         "Lunar Cutter": "西升",
         "Lumingloss": "飛景",
         "Luminous Hymn": "和光回唱",
@@ -153,9 +155,12 @@
         "Lux & Umbra": "光影雙生",
         "Marcato": "呼嘯重音",
         "Meditations on Mercy": "容赦的沉思錄",
+        "Meow": "喵嗚",
         "Moongazer's Sigil": "萬物持存的注釋",
+        "Nightmare's Desire": "魘欲",
         "Novaburst": "飛逝",
         "Ocean's Gift": "大海的餽贈",
+        "Old Fang": "舊齒",
         "Originite: Type I": "源能長刃．測壹",
         "Originite: Type II": "源能迅刀．測貳",
         "Originite: Type III": "源能配槍．測參",
@@ -478,7 +483,9 @@
       "disclaimer": "這是一個獨立的專案項目，與Kuro Games無關。所有遊戲資訊、內容和商標均屬於原始擁有者。"
     },
     "achievements": {
-      "no_achievements_found": "找不到成就"
+      "no_achievements_found": "找不到成就",
+      "tags": "標籤",
+      "no_tags_found": "找不到標籤"
     },
     "tracker": {
       "banner_summary": "卡池總覽",
