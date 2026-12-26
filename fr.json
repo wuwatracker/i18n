@@ -1,13 +1,13 @@
 {
   "domain": {
     "term": {
-      "convenes": "Convier",
+      "convenes": "Invocations",
       "convene_url": "URL d'invocation",
       "pulls": "Invocations",
       "astrites": "Astrites",
       "wuthering_waves": "Wuthering Waves",
       "pull_history": "Historique des invocations",
-      "pull_num": "Invocation N°",
+      "pull_num": "N° d'invocation",
       "item": "Objet",
       "pity": "Pitié",
       "rarity": "Rareté",
@@ -108,14 +108,14 @@
         "Blooming Jadehaven": "Havre de jade fleuri",
         "Boson Astrolabe": "Astrolabe à bosons",
         "Broadblade of Night": "Sabre de nuit",
-        "Broadblade of Voyager": "Epée du Voyageur",
+        "Broadblade of Voyager": "Épée du Voyageur",
         "Broadblade#41": "Epée #41",
         "Cadenza": "Cadenza",
         "Call of the Abyss": "Voix de l'Abîme",
         "Cantarella": "Cantarella",
         "Celestial Spiral": "Spirale céleste",
         "Commando of Conviction": "Commando de la Conviction",
-        "Comet Flare": "Comète éclatant",
+        "Comet Flare": "Comète éclatante",
         "Cosmic Ripples": "Ondes cosmiques",
         "Dauntless Evernight": "Intrépide éternel",
         "Daybreaker's Spine": "Échine de l'aube",
@@ -134,8 +134,8 @@
         "Gauntlets of Night": "Gantelets de Nuit",
         "Gauntlets of Voyager": "Gantelets du Voyageur",
         "Gauntlets#21D": "Gantelets #21D",
-        "Glint of Clouds": "Nuage scintillants",
-        "Guardian Broadblade": "Epée du Gardien",
+        "Glint of Clouds": "Nuages scintillants",
+        "Guardian Broadblade": "Épée du Gardien",
         "Guardian Gauntlets": "Gantelets du Gardien",
         "Guardian Pistols": "Pistolets du Gardien",
         "Guardian Rectifier": "Amplificateur du Gardien",
@@ -159,7 +159,7 @@
         "Moongazer's Sigil": "Sceau de veilleuse lunaire",
         "Nightmare's Desire": "Désir du cauchemar",
         "Novaburst": "Éclat de Nova",
-        "Ocean's Gift": "Don de L'Océan",
+        "Ocean's Gift": "Don de l'Océan",
         "Old Fang": "Croc ancien",
         "Originite: Type I": "Originite: Type I",
         "Originite: Type II": "Originite: Type II",
@@ -203,12 +203,12 @@
         "Thunderflare Dominion": "Règne foudroyant",
         "Thunderbolt": "Tonnerre",
         "Tragicomedy": "Tragi-comédie",
-        "Training Broadblade": "Epée Novice",
+        "Training Broadblade": "Épée Novice",
         "Training Gauntlets": "Gantelets Novices",
         "Training Pistols": "Pistolets Novices",
         "Training Rectifier": "Amplificateur Novice",
         "Training Sword": "Sabre Novice",
-        "Tyro Broadblade": "Epée Tyro",
+        "Tyro Broadblade": "Épée Tyro",
         "Tyro Gauntlets": "Gantelets Tyro",
         "Tyro Pistols": "Pistolets Tyro",
         "Tyro Rectifier": "Amplificateur Tyro",
@@ -239,7 +239,7 @@
         "Selector Ticket": "Ticket sélecteur",
         "Tidal Chorus": "Chorale des vagues",
         "Winter Brume": "Brume d'hiver",
-        "Utterance of Marvels": "Une voix fraiche",
+        "Utterance of Marvels": "Une voix fraîche",
         "Beginner's Choice Convene": "Invocation au choix du débutant",
         "Giveback Event Convene": "Bannière de remerciement",
         "New Voyage Weapon": "Arme Nouveau voyage",
@@ -256,24 +256,24 @@
       "error": {
         "generic_title": "Une erreur est survenue",
         "no_banner": "Aucune bannière trouvée.",
-        "invalid_input_format": "Votre donnée est invalide",
+        "invalid_input_format": "Le format des données saisies n'est pas valide",
         "unable_to_parse": "Nous n'arrivons pas à analyser vos données",
         "unable_to_parse_profile_data": "Ceci concerne uniquement les données de profil. Utilisez l'autre bouton d'importation pour l'historique des invocations.",
         "download_failed": "Le téléchargement a échoué",
-        "client_log_required": "Vous devez télécharger votre fichier Client.log !",
+        "client_log_required": "Vous devez importer votre fichier Client.log !",
         "cannot_find_convene_url": "URL d'invocations introuvable",
-        "no_pulls_to_download": "Pas d'invocations à importer.",
-        "need_to_upload_specific_file": "Vous devez télécharger {file} !",
+        "no_pulls_to_download": "Aucune invocation à télécharger.",
+        "need_to_upload_specific_file": "Vous devez importer {file} !",
         "sync_unavailable": "Impossible de synchroniser pour le moment.",
         "inventory_item_does_not_exist": "Cet objet n'existe pas !",
-        "planner_insufficient_materials": "Matériels insuffisants.",
+        "planner_insufficient_materials": "Matériaux insuffisants.",
         "you_must_use_a_non_guest_profile_to_export_pull_history": "Vous devez utiliser un profil autre que le profil invité pour exporter votre historique des invocations",
         "failed_to_link_email": "Impossible d'associer votre adresse e-mail",
         "failed_to_unlink_email": "Impossible de dissocier votre adresse e-mail",
         "failed_to_fetch_pulls_from_database": "Impossible de récupérer les invocations depuis notre base de données",
         "an_error_occured_while_merging_your_data": "Une erreur est survenue lors de la fusion de vos données",
         "your_email_must_be_linked_to_import_pulls": "Associez votre adresse e-mail pour importer vos invocations",
-        "your_email_must_be_linked_to_import_pulls_description": "Veuillez d'abord vous connecter et associer votre identifiant.",
+        "your_email_must_be_linked_to_import_pulls_description": "Veuillez d'abord vous connecter et associer votre identifiant de joueur.",
         "invalid_convene_url": "Impossible de charger vos données. Votre URL d'importation est peut-être invalide ou expirée. Veuillez suivre le <troubleshootingLink>guide de dépannage</troubleshootingLink> pour résoudre ce problème. Si vous souhaitez examiner vos données, vous pouvez <historyLink>ouvrir l'URL d'importation</historyLink>.",
         "import_file_cannot_be_empty": "Le fichier d'importation ne peut pas être vide",
         "your_url_is_invalid": "Votre URL n'est pas valide"
@@ -308,9 +308,9 @@
         "successfully_imported_profile": "Importation de votre profil utilisateur réussie.",
         "the_import_was_successful": "L'importation a réussi !",
         "create_profile": "Création du profil pour {playerId} réussie.",
-        "delete_pulls": "Suppression de toutes les invocations de {playerId} avec succès.",
+        "delete_pulls": "Toutes les invocations de {playerId} ont été supprimées.",
         "delete_profiles": "Suppression réussie de tous les profils.",
-        "planner_successfully_completed_plan_for_name": "Plan pour {name} complet !",
+        "planner_successfully_completed_plan_for_name": "Plan pour {name} terminé !",
         "planner_successfully_created_plan_for_name": "Création du plan pour {name} réussie.",
         "successfully_linked_email": "Votre adresse e-mail a bien été associée",
         "successfully_linked_email_description": "{email} est désormais associée à l'identifiant {playerId}.",
@@ -327,8 +327,8 @@
       "search": "Chercher",
       "search_placeholder": "Rechercher...",
       "search_reset": "Réinitialiser la recherche",
-      "type_to_confirm": "Tapez <strong></strong> pour confirmer",
-      "file_input": "Cliquez pour télécharger ou glissez-déposez",
+      "type_to_confirm": "Saisissez <strong></strong> pour confirmer",
+      "file_input": "Cliquez pour importer ou glissez-déposez",
       "accepted_formats": "Formats acceptés : {formats}",
       "filters": "Filtres",
       "rows_per_page": "Lignes par page",
@@ -340,11 +340,11 @@
       "go_home": "Retour à l'accueil",
       "switch_theme": "Changer de thème",
       "sign_in_google": "Se connecter avec Google",
-      "log_out": "Déconnecter",
+      "log_out": "Se déconnecter",
       "import_history": "Importer votre historique",
       "filter_by_rarity_num": "Filtrer par rareté {num}",
       "import": "Importer",
-      "export_json": "Exporter comme JSON",
+      "export_json": "Exporter en JSON",
       "view_pull_history": "Voir votre historique",
       "sync_your_data": "Synchroniser vos données",
       "support_us": "Soutenez-nous",
@@ -405,7 +405,7 @@
       "alert": "Alerte",
       "name": "Nom",
       "guest": "Invité",
-      "america": "Amerique",
+      "america": "Amérique",
       "europe": "Europe",
       "asia_sea_regions": "Asie, SEA, TW/HK/MO",
       "completed": "Complété",
@@ -446,7 +446,7 @@
       "on": "Activé",
       "off": "Désactivé",
       "toggle": "Basculer",
-      "signed_out": "Se déconnecter",
+      "signed_out": "Déconnecté",
       "out_of_sync": "Désynchronisé",
       "synced": "Synchronisé",
       "downloads_and_merges": "Télécharge et combine vos invocations",
@@ -478,12 +478,12 @@
       "guides": "Guides",
       "development": "Développement",
       "system_status": "Statut du système",
-      "legal": "Légal",
+      "legal": "Mentions légales",
       "partners": "Partenaires",
       "disclaimer": "Ce site est un projet de fan indépendant, non affilié ou approuvé par Kuro Games. Tous les éléments, contenus et marques du jeu appartiennent à leurs propriétaires respectifs."
     },
     "achievements": {
-      "no_achievements_found": "pas de succès trouvé",
+      "no_achievements_found": "Aucun succès trouvé",
       "tags": "Étiquettes",
       "no_tags_found": "Aucune étiquette trouvée"
     },
@@ -496,8 +496,8 @@
         "bottom": "{percentile}% derniers",
         "luckier": "Plus chanceux que {percentile}% des joueurs",
         "unluckier": "Moins chanceux que {percentile}% des joueurs",
-        "avg_pity": "Pity moyenne",
-        "avg_pity_description": "Quelle est votre pity moyenne pour un {qualityLevel} étoiles ?",
+        "avg_pity": "Pitié moyenne",
+        "avg_pity_description": "Quelle est votre pitié moyenne pour les {qualityLevel}★ ?",
         "avg_featured_pity": "Pitié moyenne des 5★ vedettes",
         "avg_featured_pity_description": "Quelle est votre pitié moyenne pour les {qualityLevel}★ vedettes ?",
         "pull_ratio": "Ratio d'invocation",
@@ -542,15 +542,15 @@
     },
     "global_stats": {
       "rarity_pulls": "Invocations {num}✦",
-      "rarity_pulls_per_pity": "Invocations {num}✦ par pity",
-      "rarity_pulls_per_pity_description": "Affiche le nombre total d'obtention en fonction de la pity",
-      "banner_summary_title": "Résumé de bannière",
-      "banner_summary_description": "Sélectionnez une bannière pour avoir un aperçu des statistiques.",
-      "view_your_statistics_responsive": "Voir vos statistiques",
+      "rarity_pulls_per_pity": "Invocations {num}✦ par pitié",
+      "rarity_pulls_per_pity_description": "Affichage du nombre total d'invocations pour chaque valeur de pitié",
+      "banner_summary_title": "Résumé de la bannière",
+      "banner_summary_description": "Sélectionnez une bannière pour obtenir un aperçu des statistiques.",
+      "view_your_statistics_responsive": "<span>Consultez</span> vos statistiques",
       "pulls_per_day": "Invocations par jour",
-      "pulls_per_day_description": "Affiche le nombre d'invocations par jour et la distribution de rareté des invocations",
+      "pulls_per_day_description": "Affichage des invocations par jour et de la répartition par rareté",
       "pulls_per_rarity": "Invocations par rareté",
-      "pulls_per_rarity_description": "Affiche la distribution de la rareté des invocations",
+      "pulls_per_rarity_description": "Affichage de la répartition par rareté",
       "pulls_per_item_description": "Affiche le nombre d'invocations par objet",
       "data_may_change_until": "Les données peuvent changer jusqu'au {finalAggregationDate}",
       "data_may_change_until_description": "L'historique des invocations expire au bout de 6 mois, les données sont donc encore en cours d'agrégation à mesure que d'autres utilisateurs importent les leurs."
@@ -632,8 +632,8 @@
     },
     "timeline": {
       "choose_server_timezone": "Choisissez votre serveur",
-      "choose_server_timezone_description": "Ajuster l'heure en fonction de votre fuseau horaire",
-      "timeline_description": "Suivez les événements de Wuthering Waves sur votre fuseau horaire ou avec d'autres <link>horaires de serveur</link>."
+      "choose_server_timezone_description": "Ajustez l'heure en fonction de votre fuseau horaire",
+      "timeline_description": "Suivez les événements de Wuthering Waves selon votre fuseau horaire ou d'autres <link>horaires de serveur</link>."
     },
     "import": {
       "select_a_method": "Choisissez une méthode",
@@ -651,19 +651,19 @@
       "paste_the_url_here": "Collez l'URL ici",
       "paste_the_json_here": "Collez vos données JSON ici",
       "go_to_installation_directory": "Accédez à votre répertoire d'installation",
-      "go_to_installation_directory_description": "Clic droit sur le lanceur de Wuthering Waves et sélectionnez <code>Ouvrir l'emplacement du fichier</code>. Vous devriez voir le fichier <code>launcher.exe</code> et de nombreux fichiers <code>.dll</code>.",
+      "go_to_installation_directory_description": "Faites un clic droit sur le lanceur de Wuthering Waves et sélectionnez <code>Ouvrir l'emplacement du fichier</code>. Vous devriez voir le fichier <code>launcher.exe</code> et de nombreux fichiers <code>.dll</code>.",
       "search_for_log": "Recherchez le fichier <code>Client.log</code> et importez-le ici",
       "airplane_mode": "Mode avion",
       "download_ascent": "Téléchargez et utilisez Ascent pour obtenir l'URL de votre historique d'invocations",
       "download_ascent_description": "De la même manière que pour obtenir votre historique pour Genshin Impact ou Honkai Star Rail, suivez <link>ce guide de Mirai0009</link> pour télécharger et utiliser <ascent>Ascent v2.1.6</ascent> pour récupérer votre URL.",
-      "download_ascent_disclaimer": "NOTE : Cette méthode supporte seulement les versions d'Android 11 ou ultérieures.",
+      "download_ascent_disclaimer": "REMARQUE : cette méthode prend uniquement en charge Android 11 et les versions ultérieures.",
       "ios_follow_tutorial_video": "Suivez notre tutoriel vidéo",
       "ios_follow_tutorial_video_description": "Comme pour obtenir votre historique d'invocations pour Genshin Impact ou Honkai Star Rail, suivez ce tutoriel vidéo pour importer vos données sur iOS.",
       "ios_certificate_disclaimer": "REMARQUE : vous devez utiliser Safari pour télécharger le fichier de certificat. D'autres navigateurs, comme Google Chrome, risquent de ne pas fonctionner.",
       "ps5_credits": "Un grand merci à <link></link> pour le partage de la méthode et des images de ce tutoriel PlayStation 5.",
-      "ps5_press_the_options_button": "Appuyez sur le bouton 'Options' de votre manette",
-      "ps5_click_on_page_information": "Appuyez sur le bouton 'Informations sur la page'",
-      "ps5_enter_your_record_id": "Entrez votre 'player_id' et le 'record_id' ici",
+      "ps5_press_the_options_button": "Appuyez sur le bouton « Options » de votre manette",
+      "ps5_click_on_page_information": "Appuyez sur le bouton « Informations sur la page »",
+      "ps5_enter_your_record_id": "Saisissez votre « player_id » et le « record_id » ici",
       "xbox_credits": "Un grand merci à coolblue2480 pour le partage de la méthode et des images.",
       "xbox_select_and_copy_convene_history_url": "Sélectionnez et copiez l'URL de votre historique d'invocations",
       "xbox_select_and_copy_convene_history_url_description": "Mettez toute l'URL en surbrillance, appuyez sur <code>B</code>, puis sur le bouton <code>Menu (☰)</code> et sélectionnez <code>Copier</code>.",
@@ -767,22 +767,22 @@
       "description": "WuWa Tracker est le tracker d'invocations et compteur de pitié n° 1 sur Wuthering Waves. Suivez vos invocations et vos succès, consultez les statistiques de chance globales, utilisez notre planificateur et calculateur d'ascension, et découvrez des guides, un wiki et des actualités pour optimiser votre expérience sur Wuthering Waves."
     },
     "achievements": {
-      "title": "Trophées",
+      "title": "Succès",
       "page_header": "Suivez vos succès en jeu et consultez toutes les récompenses obtenues jusqu'à présent",
-      "description": "Suivez vos trophées dans Wuthering Waves, importez et exportez vos données librement sur différents appareils ! WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
+      "description": "Suivez vos succès dans Wuthering Waves, importez et exportez vos données librement sur différents appareils ! WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
     },
     "tracker": {
       "index": {
         "title": "Suivi d'invocations",
         "page_header": "Consultez vos invocations récentes et comparez vos statistiques à celles des autres utilisateurs de WuWa Tracker.",
-        "description": "Consultez vos statistiques et invocations récentes dans Wuthering Waves. Utilisez le tableau de bord pour impressionner vos amis ! Wuwa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
+        "description": "Consultez vos statistiques et invocations récentes dans Wuthering Waves. Utilisez le tableau de bord pour impressionner vos amis ! WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
       },
       "global": {
         "title": "Statistiques globales",
         "title_responsive": "Statistiques globales",
-        "description": "Consultez les statistiques mondiales pour la bannière {currentBanner}, mettant en vedette {currentFeaturedResonator} ! Utilisez le tableau de bord pour impressionner vos amis ! WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
+        "description": "Consultez les statistiques mondiales pour la bannière {currentBanner}, mettant en vedette {currentFeaturedResonator} ! Utilisez le tableau de bord pour impressionner vos amis ! WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
         "banner_title": "Statistiques de la bannière {name}",
-        "banner_description": "Consultez les statistiques mondiales pour la bannière {name}. WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
+        "banner_description": "Consultez les statistiques mondiales pour la bannière {name}. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
       },
       "ownership": {
         "title": "Statistiques de possession",
@@ -807,12 +807,12 @@
     },
     "privacy_policy": {
       "title": "Politique de confidentialité - WuWa Tracker",
-      "description": "Ce document de politique de confidentialité décrit les types d'informations personnelles reçues et collectées par WuWa Tracker et comment elles sont utilisées. WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore."
+      "description": "Ce document de politique de confidentialité décrit les types d'informations personnelles reçues et collectées par WuWa Tracker et comment elles sont utilisées. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore."
     },
     "settings": {
       "title": "Paramètres",
       "page_header": "Gérez ici vos préférences et vos données du site",
-      "description": "Synchronisez vos données via Google. Gérez vos données d'invocations de Wuthering Waves en un seul endroit. WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
+      "description": "Synchronisez vos données via Google. Gérez vos données d'invocations de Wuthering Waves en un seul endroit. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
     },
     "terms_and_conditions": {
       "title": "Conditions générales d'utilisation",
@@ -825,7 +825,7 @@
     "timeline": {
       "title": "Calendrier",
       "page_header": "Suivez les derniers événements et activités de Wuthering Waves",
-      "description": "En utilisant votre fuseau horaire local ou tout autre horaire de serveur de Wuthering Waves, vous pouvez voir tous les calendriers des bannières, événements, périodes de la tour éprouvante et royaume fantôme. WuWa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
+      "description": "En utilisant votre fuseau horaire local ou tout autre horaire de serveur de Wuthering Waves, vous pouvez voir tous les calendriers des bannières, événements, périodes de la tour éprouvante et du royaume fantôme. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !"
     },
     "wiki": {
       "resonator": {
@@ -835,12 +835,12 @@
       },
       "item": {
         "title": "Objets",
-        "description": "Consultez la liste des objets de Wuthering Waves et leurs emplacements et surveiller votre inventaire, tout au même endroit. Wuwa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
+        "description": "Consultez la liste des objets de Wuthering Waves, leurs emplacements et surveillez votre inventaire, tout au même endroit. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
         "page_header": "Découvrez tous les objets de Wuthering Waves"
       },
       "weapon": {
         "title": "Armes",
-        "description": "Consultez la liste les armes de Wuthering Waves, leurs atributs et surveiller votre inventaire, tout au même endroit. Wuwa Tracker est un compteur de pity pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
+        "description": "Consultez la liste des armes de Wuthering Waves, leurs attributs et surveillez votre inventaire, tout au même endroit. WuWa Tracker est un compteur de pitié pour Wuthering Waves, utilisant les données les plus récentes avec des statistiques mondiales et plus encore. Partagez vos invocations avec vos amis et suivez votre compte !",
         "page_header": "Découvrez toutes les armes de Wuthering Waves"
       }
     },
@@ -850,7 +850,7 @@
     },
     "support": {
       "title": "Assistance",
-      "description": "Besoin d'aide pour télécharger vos données d'invocations pour Wuthering Waves ? Vous souhaitez savoir comment WuWa Tracker utilise vos données ? Consultez la FAQ de WuWa Tracker ici !"
+      "description": "Besoin d'aide pour importer vos données d'invocations pour Wuthering Waves ? Vous souhaitez savoir comment WuWa Tracker utilise vos données ? Consultez la FAQ de WuWa Tracker ici !"
     },
     "articles": {
       "title": "Articles",
@@ -886,7 +886,7 @@
         "Contact Us": "Nous contacter",
         "System Status": "Statut du système",
         "Help Translate": "Aidez à traduire",
-        "Privacy Policy": "Politique de confidentialité - WuWa Tracker",
+        "Privacy Policy": "Politique de confidentialité",
         "Terms of Service": "Conditions d'utilisation",
         "Company": "Entreprise",
         "Resources": "Ressources",
